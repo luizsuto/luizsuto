@@ -14,8 +14,6 @@ Sou de **Curitiba, PR**, e estou construindo minha transição de carreira para 
 
 ### 🛠️ Stack Técnica & Ferramentas
 
-### 🛠️ Stack Técnica & Ferramentas
-
 | Categoria | Tecnologias & Competências |
 | :--- | :--- |
 | **Business Intelligence & Dados** | `Power BI` • `Power Query` • `DAX` • `Modelagem Star Schema` • `Data Storytelling` |
