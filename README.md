@@ -63,7 +63,7 @@ Sou de **Curitiba, PR**, e estou construindo minha transição de carreira para 
 
 ### 🤝 Vamos conversar?
 
-* 💼 **LinkedIn:** [linkedin.com/in/luiz-suto/](https://www.://linkedin.com)
+* 💼 **LinkedIn:** [linkedin.com/in/luiz-suto/](https://www.linkedin.com/in/luiz-suto/)
 * 🐙 **GitHub:** [github.com/luizsuto](https://github.com)
 * 📧 **E-mail:** [luizsuto@gmail.com](mailto:seuemail@exemplo.com)
 
